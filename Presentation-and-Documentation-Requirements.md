@@ -1,4 +1,4 @@
-Presentation (straight from Lupoli):
+# Presentation (straight from Lupoli):
 
 •Your entire group will present to the client
 
