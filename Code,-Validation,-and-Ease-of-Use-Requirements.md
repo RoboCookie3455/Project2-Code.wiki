@@ -62,3 +62,21 @@ o Input validation
 •All use cases “proofs” are shown with videos for quick grading
 
     o Can be several videos in playlist
+
+# Ease of Use
+
+•Just that
+
+    o Looks into visual, informational, logical, and mechanical workup of application
+
+•Graded by client
+
+•Use as a guide
+
+    o http://www.u.arizona.edu/~awkarlow/files/Rubric.pdf
+
+•Have someone else (parent) try it an see how they like it	
+
+    o Called “Larry rule” by Lupoli
+
+    o Or the client just before the final touches!!!
